@@ -39,3 +39,8 @@ To print the top logo keep it as it opens in the slicing software
 <img width="321" height="259" alt="Screenshot 2026-12-10 190707" src="https://github.com/user-attachments/assets/19b2e51d-3069-45b6-9ee2-e40dc9bd160f" />
 
 More in the Images directory.
+
+## Demo
+
+https://github.com/user-attachments/assets/d48d10ef-3a43-437c-9931-ca9641e1f27e
+
